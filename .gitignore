@@ -1,0 +1,10 @@
+.vscode/
+*.log
+.DS_Store
+Thumbs.db
+# XAMPP/PHP temporary files
+tmp/
+
+# Ignore large binary installers and zip archives
+*.exe
+*.zip
